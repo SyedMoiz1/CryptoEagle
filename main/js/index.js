@@ -131,7 +131,7 @@ function getWatchlist(userId) {
             watchlist_addKey.push(element.key)
             watchlist.push(element.child('watchlist-item').val())
         })
-
+~
         let watchlist_notEmpty = `
             <h5>Watchlist:</h5>
             <div class="watchlist-container">
